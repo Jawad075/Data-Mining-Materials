@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+authors:
+- family-names: "MD. JAWAD"
+  given-names: "HASAN"
+title: "Data-Mining-Materials: Pharma vs Natural Abstracts Dataset"
+version: 1.0.0
+date-released: 2026-05-18
+url: "https://github.com/Jawad075/Data-Mining-Materials"
